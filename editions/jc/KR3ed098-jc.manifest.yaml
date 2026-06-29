@@ -1,0 +1,380 @@
+canonical_identifier: bkk:krp/KR3ed098/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ed098/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 救急選方
+  identifiers:
+    krp: KR3ed098
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed098.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ed098_000-jc.yaml, hash: 'sha256:9777c68a43afc670ca3738de07b331186897c18e18e4c453f1e423f7745742d9'}
+  - {seq: 1, filename: KR3ed098_001-jc.yaml, hash: 'sha256:2e27a40373e8b8b7c9abd46158bbeeadf97bcceb8b9633297ba11b18ce2a252c'}
+  - {seq: 3, filename: KR3ed098_003-jc.yaml, hash: 'sha256:b35091cdbcc1b7ceb0bca9450467343e89aeff22f369d431897b9c3a8b808e57'}
+  - {seq: 0, filename: KR3ed098_000-jc.yaml, hash: 'sha256:c1b29640e276a6e4c73b5c2b0d4a2d8e8a60fe48c0d2670c7ec07e81aa2c7a71'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ed098_000-jc.markers.yaml, hash: 'sha256:4dfe961c03a49bef120876f483a63cc8908570e2d7eff7361b9525cddb9f0785'}
+  - {seq: 1, role: markers, filename: assets/KR3ed098_001-jc.markers.yaml, hash: 'sha256:cdb3473c2de933e15b6146469ad54997082f3ac151cd9df07d56d530678a0398'}
+  - {seq: 3, role: markers, filename: assets/KR3ed098_003-jc.markers.yaml, hash: 'sha256:ba764e5daef3bc444c9b0fabcdcde8d06e052ef1902985a499c4929712de8ffc'}
+  - {seq: 0, role: markers, filename: assets/KR3ed098_000-jc.markers.yaml, hash: 'sha256:4dfe961c03a49bef120876f483a63cc8908570e2d7eff7361b9525cddb9f0785'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ed098_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 586
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed098_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 465
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 21804
+  label: 上卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 1752
+  label: 諸卒死門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d3
+    span:
+    - body
+    - 1752
+    - 2186
+  label: 中惡門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d4
+    span:
+    - body
+    - 2186
+    - 4452
+  label: 五絕死門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d5
+    span:
+    - body
+    - 4452
+    - 6186
+  label: 卒中風門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d6
+    span:
+    - body
+    - 6186
+    - 6635
+  label: 脫陽門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d7
+    span:
+    - body
+    - 6635
+    - 8508
+  label: 諸厥門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d8
+    span:
+    - body
+    - 8508
+    - 9363
+  label: 癲癇門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d9
+    span:
+    - body
+    - 9363
+    - 9918
+  label: 中寒凍死門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d10
+    span:
+    - body
+    - 9918
+    - 10649
+  label: 中暑暍死門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d11
+    span:
+    - body
+    - 10649
+    - 11854
+  label: 霍亂門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d12
+    span:
+    - body
+    - 11854
+    - 12568
+  label: 攪腸沙門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d13
+    span:
+    - body
+    - 12568
+    - 13665
+  label: 腳氣衝心門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d14
+    span:
+    - body
+    - 13665
+    - 14687
+  label: 諸卒失血門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d15
+    span:
+    - body
+    - 14687
+    - 15598
+  label: 卒心腹痛門附卒疝奔豚積氣鬱冒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d16
+    span:
+    - body
+    - 15598
+    - 15879
+  label: 急喉痹門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d17
+    span:
+    - body
+    - 15879
+    - 16849
+  label: 小便急閉門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d18
+    span:
+    - body
+    - 16849
+    - 17806
+  label: 卒暴雜證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d19
+    span:
+    - body
+    - 17806
+    - 19775
+  label: 婦人急證門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed098_jc_001-d4d20
+    span:
+    - body
+    - 19775
+    - 21804
+  label: 小兒急證門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 19370
+  label: 下卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 651
+  label: 疔瘡急證門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d3
+    span:
+    - body
+    - 651
+    - 1593
+  label: 金瘡攧撲門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d4
+    span:
+    - body
+    - 1593
+    - 2014
+  label: 破傷風門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d5
+    span:
+    - body
+    - 2014
+    - 3041
+  label: 湯火傷門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d6
+    span:
+    - body
+    - 3041
+    - 7573
+  label: 咬傷門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d7
+    span:
+    - body
+    - 7573
+    - 8616
+  label: 諸物入耳門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d8
+    span:
+    - body
+    - 8616
+    - 9814
+  label: 誤吞諸物門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d9
+    span:
+    - body
+    - 9814
+    - 10814
+  label: 諸物哽噎門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d10
+    span:
+    - body
+    - 10814
+    - 11301
+  label: 諸物入肉門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d11
+    span:
+    - body
+    - 11301
+    - 14530
+  label: 中藥毒門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed098_jc_003-d5d12
+    span:
+    - body
+    - 14530
+    - 19370
+  label: 中飲食毒門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed098_jc_000-d6.h1s1
+    span:
+    - body
+    - 0
+    - 464
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:824c4c3c7f1be2f190350d850c70aad4826f967f79b85df9a57e465de2e6c312
